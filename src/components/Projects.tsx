@@ -31,8 +31,8 @@ const projectsData: Project[] = [
     description: "A modern, full-stack portfolio website featuring an integrated admin dashboard for seamless content and project management. The platform supports secure authentication with Next-Auth, state management via React Context API. The admin dashboard allows easy updates to portfolio content, project listings, and blog posts, all within a responsive and visually engaging UI",
     image: "/lovable-uploads/port.png",
     tags: ["React", "Next.js", "Tailwind CSS", "TypeScript", "Node.js", "Express.js", "Next-Auth", "Context-API", "Mongo"],
-    demoUrl: "https://www.shubhamrakheja.online/",
-    githubUrl: "https://github.com/shubham220420/NewPortFolio"
+    demoUrl: "https://sumit-kadam-portfolio.vercel.app/",
+    githubUrl: "https://github.com/Sumit-Kadam-07/New-Portfolio"
   },
    {
     id: 4,
